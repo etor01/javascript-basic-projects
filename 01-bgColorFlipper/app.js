@@ -1,5 +1,5 @@
-const changeColorBtn = document.getElementById("colorBtn");
-const colorValue = document.getElementById("colorValue");
+const changeColorBtn = document.getElementById("colorBtn"); // Get the button element
+const colorValue = document.getElementById("colorValue"); // Get the element to display the color value
 
 // Event listener for the button click
 changeColorBtn.addEventListener("click", () => {
