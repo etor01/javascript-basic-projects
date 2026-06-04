@@ -1,0 +1,42 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+.container {
+  text-align: center;
+  background-color: #fff;
+  padding: 1em;
+  border-radius: 10px;
+  width: auto;
+  height: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 1.5em;
+}
+
+#colorBtn {
+  padding: 10px 20px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #ff8826;
+  color: #000000;
+  border: none;
+  border-radius: 5px;
+}
+
+#colorBtn:hover {
+  background-color: #ff6600;
+}
+
+#colorValue {
+  font-weight: bold;
+  color: #ff8826;
+}
